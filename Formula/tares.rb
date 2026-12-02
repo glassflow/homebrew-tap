@@ -1,8 +1,8 @@
 class Tares < Formula
   desc "Data plane for always-on AI agents"
   homepage "https://github.com/glassflow/tares"
-  url "https://files.pythonhosted.org/packages/5d/f7/feb75e8af1bf8618de21e2d9dfa2c6e5506f64c6e9b5158d1f48b87ac679/tares-2.0.1.tar.gz"
-  sha256 "c9b7bad62e73b19c4da8db2b49724c38c710f166d89bd007b9eb3ce6da80aaa3"
+  url "https://files.pythonhosted.org/packages/26/9e/f668c48a8efe00704e74a0bf60a0c605ace8343afcdd33853b6ac165fc82/tares-2.1.0.tar.gz"
+  sha256 "6bb664d958d30161eff468a9a283ed8f4c389c7a80ff914d9d8082a420894f60"
   license "MIT"
 
   depends_on "python@3.14"
